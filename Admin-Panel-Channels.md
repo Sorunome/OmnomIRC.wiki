@@ -1,3 +1,5 @@
+[&lt;&lt; Back to Admin Panel](https://github.com/Sorunome/OmnomIRC2/wiki/Admin-Panel)
+
 This is where you configure which channels exist and to which network they belong.
 
 ![Admin Panel Channels](https://img.ourl.ca/channels_index_page.png)
