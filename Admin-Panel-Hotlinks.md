@@ -1,3 +1,5 @@
+[&lt;&lt; Back to Admin Panel](https://github.com/Sorunome/OmnomIRC2/wiki/Admin-Panel)
+
 Here you can configure the hotlinks, the links in the top-right corner.
 
 **Only use this if you know what you are doing!**
