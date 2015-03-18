@@ -1,3 +1,5 @@
+[&lt;&lt; Back to Admin Panel](https://github.com/Sorunome/OmnomIRC2/wiki/Admin-Panel)
+
 You will probably never have to touch this.
 
 ![Admin Panel Misc](https://img.ourl.ca/misc_index_page.png)
