@@ -1,3 +1,5 @@
+[&lt;&lt; Back to Admin Panel](https://github.com/Sorunome/OmnomIRC2/wiki/Admin-Panel)
+
 Here you can configure which smileys will show up in OmnomIRC!
 
 ![Admin Panel Smileys](https://img.ourl.ca/smileys_index_page.png)
