@@ -1,3 +1,5 @@
+[&lt;&lt; Back to Admin Panel](https://github.com/Sorunome/OmnomIRC2/wiki/Admin-Panel)
+
 Here you can enable websockets.
 
 ![Admin Panel WebSocket](https://img.ourl.ca/websockets_index_page.png)
