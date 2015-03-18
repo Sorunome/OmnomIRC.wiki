@@ -1,3 +1,5 @@
+[&lt;&lt; Back to Admin Panel](https://github.com/Sorunome/OmnomIRC2/wiki/Admin-Panel)
+
 This is where you edit the network settings.
 
 ![Admin Panel Networks](https://img.ourl.ca/networks_index_page.png)
