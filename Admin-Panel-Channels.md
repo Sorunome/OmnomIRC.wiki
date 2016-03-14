@@ -15,5 +15,3 @@ If you decide that you do not want to use a channel later on, you just disable i
 OmnomIRC networks have, in the advanced settings, an _order_ option, and that is the index by which the channels will be, individually for each network, sorted, starting with the smallest number.
 
 OmnomIRC networks also have a _hidden_ option which will only make that channel appear if you enable the hidden channels in the options menu.
-
-**A restart of the bot.py file is required if you change channels concerning an IRC network**
