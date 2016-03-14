@@ -10,7 +10,7 @@ Ever network as the following settings:
  - Enabled: if the network is enabled
  - Normal: how the nick should appear in normal chat
  - Userlist: how the nick should appear in the userlist
- - IRC: the irc color code and nick prefix for this network **A restart of the bot.py file is required upon change**
+ - IRC: the irc color code and nick prefix for this network
 
 _Normal_ and _Userlist_ have the following replaces:
  - NICK: the nick of the user chatting
@@ -32,10 +32,10 @@ You most likely will not need this, because who needs to be able to chat from a 
 
 ![CalcNet Network](https://img.ourl.ca/networks_calcnet.png)
 
-All network-specific settings here are server and port. **A restart of the bot.py file is required upon change**
+All network-specific settings here are server and port.
 
 ### IRC
-This is where things get fun: let's connect to some IRC network! **A restart of the bot.py file is required upon any change here**
+This is where things get fun: let's connect to some IRC network!
 
 ![IRC Network](https://img.ourl.ca/networks_irc.png)
 
